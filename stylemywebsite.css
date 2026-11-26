@@ -276,6 +276,11 @@ footer {
   color: #475569;
 }
 
+.badge.html {
+  background-color: #ffedd5;
+  color: #c2410c;
+}
+
 .project-card p {
   color: #64748b;
   font-size: 0.95rem;
